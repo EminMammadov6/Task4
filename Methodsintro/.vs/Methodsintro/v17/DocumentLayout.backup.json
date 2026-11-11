@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Code1\\Methods\\Methodsintro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39B8C220-5EB5-47EE-BA2A-C4A710C68850}|Methodsintro\\Methodsintro.csproj|c:\\users\\user\\desktop\\code1\\methods\\methodsintro\\methodsintro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B8C220-5EB5-47EE-BA2A-C4A710C68850}|Methodsintro\\Methodsintro.csproj|solutionrelative:methodsintro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Code1\\Methods\\Methodsintro\\Methodsintro\\Program.cs",
+              "RelativeDocumentMoniker": "Methodsintro\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Code1\\Methods\\Methodsintro\\Methodsintro\\Program.cs*",
+              "RelativeToolTip": "Methodsintro\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T06:39:20.068Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.AssemblyInfo.cs
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\bin\Debug\net8.0\Methodsintro.exe
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\bin\Debug\net8.0\Methodsintro.deps.json
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\bin\Debug\net8.0\Methodsintro.runtimeconfig.json
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\bin\Debug\net8.0\Methodsintro.dll
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\bin\Debug\net8.0\Methodsintro.pdb
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.dll
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\refint\Methodsintro.dll
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.pdb
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsintro.genruntimeconfig.cache
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\ref\Methodsintro.dll
+C:\Users\user\Desktop\Code1\Methods\Methodsintro\Methodsintro\obj\Debug\net8.0\Methodsi.9723A036.Up2Date

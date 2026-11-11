@@ -1,0 +1,42 @@
+﻿//// See https://aka.ms/new-console-template for more information
+//Console.WriteLine("Hello, World!");
+
+//1. Kitab etiketi çap et
+
+//void PrintBookLabel(string bookname, string author)
+//{
+//    Console.WriteLine($"book name: {bookname}\n author: {author}");
+//}
+//PrintBookLabel("Cinayet ve Ceza", "Fyodor dostoyevski");
+
+
+//2  Sifarişin məbləğini hesabla
+
+string createbooklabel(string bookname, string author)
+{
+    return $"book name: {bookname},\n author: {author}";
+}
+Console.WriteLine("kitabin adin qeyd edin:");
+string bookname = Console.ReadLine();
+Console.WriteLine("kitabin yazarini qeyd edin:");
+string authorname = Console.ReadLine();
+Console.WriteLine(createbooklabel(bookname, authorname));
+
+
+//3. Yığım planını göstər
+
+//void PrintSavingsPlan(int days, decimal dailyAmount)
+//{
+
+//    Console.WriteLine($"Days: {days},\n Daily Amount: {dailyAmount:C}");
+//}
+//PrintSavingsPlan(30, 5.50m);
+
+
+int CreateSavingsPlan(int days, decimal dailyAmount)
+{
+    return int{ days},\n decimal daily  amount: { dailyAmount: C}
+    ;
+
+}
+
