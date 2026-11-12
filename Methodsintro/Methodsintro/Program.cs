@@ -237,3 +237,155 @@
 
 //Console.WriteLine($"Bilet sayı: {ages.Length}");
 //Console.WriteLine($"Ümumi məbləğ: {result} AZN");
+
+
+
+
+//6. Massivin ədədi ortasını hesabla ..................................
+
+//void PrintAverage(int[] numbers)
+//{
+//    if (numbers.Length == 0)
+//    {
+//        Console.WriteLine("Massiv boşdur.");
+//        return;
+//    }
+//    int count = numbers.Length;
+//    int sum = 0;
+//    foreach (int number in numbers)
+//    {
+//        sum += number;
+//    }
+//    double average = (double)sum / count;
+//    Console.WriteLine($"Massivin ədədi ortası: {average}");
+//}
+
+//Console.Write("Neçə ədəd daxil edəcəksən? ");
+//int n = int.Parse(Console.ReadLine());
+
+//int[] numbers = new int[n];
+
+//for (int i = 0; i < numbers.Length; i++)
+//{
+//    Console.Write($"{i + 1}-ci ədədi daxil et: ");
+//    numbers[i] = int.Parse(Console.ReadLine());
+//}
+//PrintAverage(numbers);
+
+
+
+// double CalculateAverage(int[] numbers)
+//{
+//    if (numbers.Length == 0)
+//    {
+//        return 0;
+//    }
+//    double sum = 0;
+//    foreach (int number in numbers)
+//    {   
+//        sum += number;
+//    }
+//    return sum / numbers.Length;
+
+//}
+//Console.Write("Neçə ədəd daxil edəcəksən? ");
+//int n = int.Parse(Console.ReadLine());
+
+//int[] numbers = new int[n];
+
+//for (int i = 0; i < numbers.Length; i++)
+//{
+//    Console.Write($"{i + 1}-ci ədədi daxil et: ");
+//    numbers[i] = int.Parse(Console.ReadLine());
+//}
+//double result = CalculateAverage(numbers);
+//Console.WriteLine($"Massivin ədədi ortası: {result}");  
+//CalculateAverage(numbers);
+
+
+
+//7. Mənfi ədədləri sıfırla əvəz et..................................   
+//void ReplaceNegativesWithZero(int[] numbers)
+//{
+//    for (int i = 0; i < numbers.Length; i++)
+//    {
+//        if (numbers[i] < 0)
+//        {
+//            numbers[i] = 0;
+//        }
+//    }
+//}
+//int[] numbers = { -2, 3, -4, 5, -6 };
+
+//Console.Write("Əvvəl: ");
+//foreach (int number in numbers)
+//{
+//    Console.Write(number + " ");
+//}
+
+//ReplaceNegativesWithZero(numbers);
+
+//Console.WriteLine();
+//Console.Write("Sonra: ");
+//foreach (int number in numbers)
+//{
+//    Console.Write(number + " ");
+//}
+
+
+//int[] ReplaceNegativesWithZero(int[] numbers)
+//{
+//    int[] result = new int[numbers.Length];
+//    for (int i = 0; i < numbers.Length; i++)
+//    {
+//        if (numbers[i] < 0)
+//        {
+//            result[i] = 0;
+//        }
+//        else
+//        {
+//            result[i] = numbers[i];
+//        }
+//    }
+//    return result;
+
+//}
+//int[] numbers = { -2, 3, -4, 5, -6 };
+
+//int[] result = ReplaceNegativesWithZero(numbers);
+//Console.Write("Nəticə: ");
+//foreach (int number in result)
+//{
+//    Console.Write(number + " ");
+//}
+
+
+//8. Gündəlik temperatur fərqlərini hesabla...................................
+
+//void PrintTemperatureChanges(double[] temperatures)
+//{
+//    for (int i = 0; i < temperatures.Length - 1; i++)
+//    {
+//        double change = temperatures[i + 1] - temperatures[i];
+//        Console.Write($" {change} °C , ");
+//    }
+//}
+
+//double[] temperatures = { 20, 22, 19, 25, 21 };
+//PrintTemperatureChanges(temperatures);
+
+//int[] CalculateTemperatureChanges(double[] temperatures) { 
+//    int[] changes = new int[temperatures.Length - 1];
+//    for (int i = 0; i < temperatures.Length - 1; i++)
+//    {
+//        changes[i] = (int)(temperatures[i + 1] - temperatures[i]);
+//    }
+//    return changes;
+//}
+//double[] temperatures = { 20, 22, 19, 25, 21 };
+//int[] temperatureChanges = CalculateTemperatureChanges(temperatures);
+//Console.WriteLine("Gündəlik temperatur fərqləri:");
+//foreach (int change in temperatureChanges)
+//{
+//    Console.Write($"{change} °C , ");
+//}
